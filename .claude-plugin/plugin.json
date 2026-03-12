@@ -1,0 +1,12 @@
+{
+  "name": "land-acquisition-intel",
+  "description": "Land acquisition intelligence pipeline — score and rank parcels for datacenters, warehouses, solar farms, agricultural operations, and industrial sites. Fetches real parcel data from public ArcGIS/OSM sources (no paid APIs) and outputs ranked CSVs of top candidate sites.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Maksim Soltan",
+    "email": "gonzih@gmail.com"
+  },
+  "homepage": "https://github.com/Gonzih/land-acquisition-intel",
+  "repository": "https://github.com/Gonzih/land-acquisition-intel",
+  "license": "MIT"
+}
